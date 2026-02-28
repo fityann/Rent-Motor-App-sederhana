@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0F0C29"> <TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="STRUK PENYEWAAN"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:gravity="center"
+    android:layout_marginBottom="32dp"
+    android:textColor="#FFFFFF"
+    android:letterSpacing="0.1"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="10dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:id="@+id/tvResNoSewa" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="No Sewa: #" android:textColor="#888888" android:textSize="14sp" />
+
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE" android:layout_marginVertical="12dp"/>
+
+            <TextView android:id="@+id/tvResNama" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Nama: -" android:textSize="16sp" android:textColor="#333333" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tvResMerk" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Unit: -" android:textSize="16sp" android:textColor="#555555" android:layout_marginTop="8dp"/>
+
+            <TextView android:id="@+id/tvResPaket" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Paket: -" android:textSize="16sp" android:textColor="#555555" android:layout_marginTop="8dp"/>
+
+            <TextView android:id="@+id/tvResDurasi" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Durasi: -" android:textSize="16sp" android:textColor="#555555" android:layout_marginTop="8dp"/>
+
+            <View android:layout_width="match_parent" android:layout_height="2dp" android:background="#FF9800" android:layout_marginVertical="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TOTAL PEMBAYARAN"
+                android:textSize="12sp"
+                android:textColor="#888888"
+                android:gravity="right"/>
+
+            <TextView
+                android:id="@+id/tvResTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                android:gravity="right"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btnLihatHistory"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="LIHAT HISTORY"
+        android:textStyle="bold"
+        android:backgroundTint="#FF9800"
+        app:cornerRadius="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnKembali"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="SEWA LAGI"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3F51B5"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0C29"> <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FORM SEWA MOTOR"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_gravity="center"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="24dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        android:layout_marginBottom="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Data Penyewa" android:textStyle="bold" android:textColor="#FF9800" android:layout_marginBottom="12dp"/>
+
+            <EditText android:id="@+id/etNoSewa" android:layout_width="match_parent" android:layout_height="50dp"
+                android:hint="Nomor Sewa" android:background="@drawable/edittext_rounded" android:paddingHorizontal="12dp" android:layout_marginBottom="12dp" />
+
+            <EditText android:id="@+id/etNamaPenyewa" android:layout_width="match_parent" android:layout_height="50dp"
+                android:hint="Nama Penyewa" android:background="@drawable/edittext_rounded" android:paddingHorizontal="12dp" android:layout_marginBottom="12dp" />
+
+            <EditText android:id="@+id/etAlamat" android:layout_width="match_parent" android:layout_height="50dp"
+                android:hint="Alamat" android:background="@drawable/edittext_rounded" android:paddingHorizontal="12dp" android:layout_marginBottom="12dp" />
+
+            <EditText android:id="@+id/etNoIdentitas" android:layout_width="match_parent" android:layout_height="50dp"
+                android:hint="Nomor Identitas" android:background="@drawable/edittext_rounded" android:paddingHorizontal="12dp" android:layout_marginBottom="20dp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Detail Motor" android:textStyle="bold" android:textColor="#FF9800" android:layout_marginBottom="8dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Merek Motor" android:textSize="12sp" />
+            <Spinner android:id="@+id/spMerkMotor" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginBottom="12dp" android:background="@drawable/edittext_rounded"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jenis Motor (CC)" android:textSize="12sp" />
+            <Spinner android:id="@+id/spJenisMotor" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginBottom="20dp" android:background="@drawable/edittext_rounded"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Pilihan Paket" android:textStyle="bold" android:textColor="#FF9800" android:layout_marginBottom="8dp"/>
+
+            <RadioGroup android:id="@+id/rgPaket" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+                <RadioButton android:id="@+id/rbHarian" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Harian (50rb)" />
+                <RadioButton android:id="@+id/rbMingguan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mingguan (300rb)" />
+                <RadioButton android:id="@+id/rbBulanan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bulanan (1jt)" />
+            </RadioGroup>
+
+            <EditText android:id="@+id/etDurasi" android:layout_width="match_parent" android:layout_height="50dp"
+                android:hint="Durasi Sewa (Angka)" android:inputType="number" android:background="@drawable/edittext_rounded" android:paddingHorizontal="12dp" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="HITUNG TOTAL"
+        android:textStyle="bold"
+        android:backgroundTint="#FF9800"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>
+</ScrollView>
